@@ -11,33 +11,10 @@
     ],
   },
   "files": [
+    { "kind": "folder", "path": "idlergame", "target-membership": [ "idlergame" ] },
+    { "kind": "group", "name": "Frameworks" },
+    { "path": "Info.plist" },
     {
-      "kind": "folder",
-      "path": "idlergame",
-      "target-membership": [
-        "idlergame",
-      ],
-      "membership-exceptions": [
-        {
-          "target": "idlergame",
-          "exclusions": [
-            "Info.plist",
-          ],
-        },
-      ],
-    }, {
-      "kind": "group",
-      "name": "Frameworks",
-      "children": [
-        {
-          "path": "<DEVELOPER>/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk/System/Library/Frameworks/GameKit.framework",
-          "target-membership": [
-            "idlergame/frameworks",
-            { "build-phase": "idlergame/copy/Embed Frameworks", "code-sign-on-copy": true, "header-preservation": "remove-on-copy" },
-          ],
-        },
-      ],
-    }, {
       "kind": "group",
       "name": "Products",
       "children": [
@@ -70,7 +47,7 @@
         "ENABLE_PREVIEWS": "YES",
         "ENABLE_USER_SELECTED_FILES": "readonly",
         "GENERATE_INFOPLIST_FILE": "YES",
-        "INFOPLIST_FILE": "MyApp/Info.plist",
+        "INFOPLIST_FILE": "Info.plist",
         "INFOPLIST_KEY_LSApplicationCategoryType": "public.app-category.games",
         "INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]": "YES",
         "INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]": "YES",
@@ -161,8 +138,9 @@
     "MTL_ENABLE_DEBUG_INFO[config=Debug]": "INCLUDE_SOURCE",
     "MTL_ENABLE_DEBUG_INFO[config=Release]": "NO",
     "MTL_FAST_MATH": "YES",
-    "ONLY_ACTIVE_ARCH[config=Debug]": "YES",
+    "ONLY_ACTIVE_ARCH": "YES",
     "PROJECT_UNIQUE_VALUE": "BMT8G1LG",
+    "SDKROOT": "iphoneos",
     "STRING_CATALOG_GENERATE_SYMBOLS": "YES",
     "SWIFT_ACTIVE_COMPILATION_CONDITIONS[config=Debug]": "DEBUG $(inherited)",
     "SWIFT_COMPILATION_MODE[config=Release]": "wholemodule",
